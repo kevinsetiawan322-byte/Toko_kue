@@ -1,0 +1,35 @@
+.grid-containering {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    gap: 5px;
+    padding: 5px;
+  }
+  
+.grid-containering > div {
+    background-color: rgba(255, 255, 255, 0.8);
+  }
+  
+.itemm1 {
+    grid-row: 1 / 6;
+  }
+
+  .vertical-menu {
+    width: 200px;
+  }
+  
+  .vertical-menu a {
+    background-color: #eee;
+    color: black;
+    display: block;
+    padding: 12px;
+    text-decoration: none;
+  }
+  
+  .vertical-menu a:hover {
+    background-color: #ccc;
+  }
+  
+  .vertical-menu a.active {
+    background-color: #000000;
+    color: white;
+  }
